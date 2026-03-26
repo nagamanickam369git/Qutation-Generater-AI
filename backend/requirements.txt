@@ -1,0 +1,6 @@
+flask
+flask-cors
+pyautogen
+reportlab
+requests
+python-dotenv

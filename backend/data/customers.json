@@ -1,0 +1,26 @@
+[
+  {
+    "customer_id": "CUST-001",
+    "customer_name": "John Doe",
+    "company_name": "Hope Artificial Intelligence Pvt Ltd",
+    "contact_person": "John Doe",
+    "billing_address": "Old Anandas, SG Arcade, 36, Marudhamalai Rd, IOB Colony, Vadavalli, Coimbatore, Tamil Nadu 641046",
+    "shipping_address": "Old Anandas, SG Arcade, 36, Marudhamalai Rd, IOB Colony, Vadavalli, Coimbatore, Tamil Nadu 641046",
+    "place_of_supply": "Tamil Nadu",
+    "phone": "9876543210",
+    "email": "john.doe@hopeai.com",
+    "gstin": "33ABCDE1234F1Z5"
+  },
+  {
+    "customer_id": "CUST-002",
+    "customer_name": "Sarah Smith",
+    "company_name": "Tech Solutions Inc",
+    "contact_person": "Sarah Smith",
+    "billing_address": "123 Business Hub, OMR, Chennai, Tamil Nadu 600096",
+    "shipping_address": "123 Business Hub, OMR, Chennai, Tamil Nadu 600096",
+    "place_of_supply": "Tamil Nadu",
+    "phone": "9123456789",
+    "email": "sarah@techsolutions.com",
+    "gstin": "33ASDFG5678H1Z2"
+  }
+]

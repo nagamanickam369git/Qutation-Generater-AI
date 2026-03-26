@@ -1,0 +1,110 @@
+{
+  "products": [
+    {
+      "product_code": "HP-LAP-001",
+      "item_name": "HP Victus 15",
+      "brand": "HP",
+      "model": "Victus 15-fa0000",
+      "description": "Intel Core i5-12450H, 8GB DDR4 RAM, 512GB SSD, NVIDIA GeForce GTX 1650, 15.6-inch FHD",
+      "unit_price": 58990,
+      "gst_percent": 18,
+      "discount_percent": 12,
+      "hsn_sac_code": "8471",
+      "img": "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "product_code": "HP-LAP-002",
+      "item_name": "HP Pavilion Aero 13",
+      "brand": "HP",
+      "model": "13-be2000",
+      "description": "AMD Ryzen 5 7535U, 16GB RAM, 512GB SSD, 13.3-inch WUXGA, Ultra-lightweight",
+      "unit_price": 68000,
+      "gst_percent": 18,
+      "discount_percent": 15,
+      "hsn_sac_code": "8471",
+      "img": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "product_code": "HP-LAP-003",
+      "item_name": "HP Laptop 15s",
+      "brand": "HP",
+      "model": "15s-fq5007TU",
+      "description": "Intel Core i3-1215U, 8GB RAM, 512GB SSD, 15.6-inch FHD, Windows 11",
+      "unit_price": 42000,
+      "gst_percent": 12,
+      "discount_percent": 8,
+      "hsn_sac_code": "8471",
+      "img": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "product_code": "HP-ACC-001",
+      "item_name": "HP Wireless Mouse",
+      "brand": "HP",
+      "model": "200",
+      "description": "HP 200 Wireless Mouse, 2.4GHz wireless connection, 1000 DPI optical sensor",
+      "unit_price": 799,
+      "gst_percent": 18,
+      "discount_percent": 5,
+      "hsn_sac_code": "8471",
+      "img": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "product_code": "HP-ACC-002",
+      "item_name": "HP Wired Keyboard",
+      "brand": "HP",
+      "model": "150",
+      "description": "HP 150 Wired Keyboard, quiet keys, slim design, USB connection",
+      "unit_price": 699,
+      "gst_percent": 12,
+      "discount_percent": 5,
+      "hsn_sac_code": "8471",
+      "img": "https://images.unsplash.com/photo-1618384881928-8283aa630c7d?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "product_code": "HP-ACC-003",
+      "item_name": "HP USB-C Flash Drive",
+      "brand": "HP",
+      "model": "x5000m",
+      "description": "HP 64GB USB 3.1 Gen 1 and USB Type-C Flash Drive",
+      "unit_price": 1200,
+      "gst_percent": 18,
+      "discount_percent": 10,
+      "hsn_sac_code": "8523",
+      "img": "https://images.unsplash.com/photo-1563220465-983823793774?auto=format&fit=crop&q=80&w=400"
+    },
+    {
+      "product_code": "HP-ACC-004",
+      "item_name": "HP External Hard Drive",
+      "brand": "HP",
+      "model": "P500",
+      "description": "HP P500 1TB Portable SSD, USB 3.2 Gen 2, Compact and lightweight",
+      "unit_price": 5500,
+      "gst_percent": 18,
+      "discount_percent": 10,
+      "hsn_sac_code": "8471",
+      "img": "https://images.unsplash.com/photo-1544099858-75feeb57f0ce?auto=format&fit=crop&q=80&w=400"
+    }
+  ],
+  "bundle_rules": [
+    {
+      "name": "Laptop + Mouse Bundle",
+      "condition": "Any HP Laptop AND HP Wireless Mouse",
+      "benefit": "Additional 10% discount on the Wireless Mouse price"
+    },
+    {
+      "name": "Full Set Discount",
+      "condition": "Laptop + Mouse + Keyboard",
+      "benefit": "Additional 5% discount on the total taxable value of all items"
+    }
+  ],
+  "bulk_discount_rules": [
+    {
+      "condition": "Quantity >= 5",
+      "benefit": "Extra 2% discount on each item"
+    },
+    {
+      "condition": "Quantity >= 10",
+      "benefit": "Extra 5% discount on each item"
+    }
+  ]
+}
